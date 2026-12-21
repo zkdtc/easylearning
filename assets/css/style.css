@@ -271,3 +271,7 @@ a { color: inherit; text-decoration: none; }
 .tiers .badge { font-size: 12px; background: var(--yellow-soft,#fff8e1); color: #b45309; border-radius: 4px; padding: 1px 6px; }
 .cta-band .tiers { align-items: center; color: #e6e9f5; margin: 0 0 22px; }
 .cta-band .tiers .tier strong { color: var(--yellow); }
+
+/* Video embed */
+.video-wrap { max-width: 860px; margin: 0 auto; aspect-ratio: 16 / 9; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-sm); background: #000; }
+.video-wrap iframe { width: 100%; height: 100%; border: 0; display: block; }
